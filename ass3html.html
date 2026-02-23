@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart To-Do List</title>
+    <link rel="stylesheet" href="ass3css.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Smart To-Do List App</h1>
+
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Enter new task...">
+            <button onclick="handleAddTask()">Add Task</button>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" onclick="changeFilter('all')">All</button>
+            <button class="filter-btn" onclick="changeFilter('completed')">Completed</button>
+            <button class="filter-btn" onclick="changeFilter('pending')">Pending</button>
+        </div>
+
+        <div id="taskList" class="task-list"></div>
+
+        <div id="emptyMessage" class="empty-message">
+            You're all caught up!
+        </div>
+
+        <div class="stats">
+            <h3>Analytics</h3>
+            <p>Total Tasks: <span id="totalTasks">0</span></p>
+            <p>Completed: <span id="completedTasks">0</span></p>
+            <p>Pending: <span id="pendingTasks">0</span></p>
+        </div>
+
+    </div>
+
+    <script src="ass3js.js"></script>
+</body>
+</html>
